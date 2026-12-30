@@ -161,9 +161,23 @@ a {
   mask-image: radial-gradient(ellipse, #000 20%, transparent 72%);
   z-index: -1;
 }
-.art img {
-  position: relative;
-  width: 100%;
+.portrait {
+  position: absolute;
+  inset: 16%;
+  width: 68%;
+  height: 68%;
+  object-fit: cover;
+  object-position: center 26%;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, #a775ff 12%, #7557ed 48%, #19ecf6 85%);
+  box-shadow: 0 12px 36px #16144830;
+}
+.mascot {
+  position: absolute;
+  width: 37%;
+  bottom: 8%;
+  right: 4%;
   height: auto;
   filter: drop-shadow(0 15px 12px #6143cd20);
 }
@@ -175,8 +189,8 @@ i {
   left: 17%;
 }
 i:nth-of-type(2) {
-  left: 90%;
-  top: 63%;
+  left: 91%;
+  top: 53%;
   color: #00bace;
 }
 i:nth-of-type(3) {
@@ -454,7 +468,7 @@ small svg {
     radial-gradient(closest-side at 38% 50%, #753cfa66, transparent),
     radial-gradient(closest-side at 65% 58%, #00e7ff47, transparent);
 }
-[data-theme="dark"] .art img {
+[data-theme="dark"] .mascot {
   filter: drop-shadow(0 0 22px #8b5cf636);
 }
 [data-theme="dark"] .cards a {
@@ -498,7 +512,7 @@ small svg {
   height: 5px;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .art img {
+  .mascot {
     animation: float 6s ease-in-out infinite;
   }
   .art i {
